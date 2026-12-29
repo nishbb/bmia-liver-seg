@@ -1,0 +1,10 @@
+.venv
+.git
+demo_output
+runs
+checkpoints
+sample_data
+**/*.nii
+**/*.nii.gz
+**/*.pt
+**/__pycache__

@@ -1,0 +1,31 @@
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+*.egg-info/
+build/
+dist/
+.venv/
+.DS_Store
+
+# Never commit imaging data or trained weights. See DATA.md.
+# tests/test_repo_hygiene.py fails if any of these are tracked.
+*.nii
+*.nii.gz
+*.mha
+*.mhd
+*.nrrd
+*.dcm
+*.npy
+*.npz
+*.pt
+*.pth
+*.ckpt
+*.zip
+checkpoints/
+demo_output/
+runs/
+sample_data/
+.env
+kaggle.json

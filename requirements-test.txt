@@ -1,0 +1,14 @@
+# Exact versions the test suite was run with (Python 3.12). Used by CI and Docker.
+# torch stays below 2.16: 2.16.0 removed torch.jit.interface, which MONAI 1.6.2
+# still uses at import time (monai/networks/nets/dints.py), so `import monai`
+# fails. Checked on 2026-12-29: 2.13.0 and 2.15.0 import, 2.16.0 does not.
+torch==2.13.0
+monai==1.6.2
+SimpleITK==2.6.0
+nibabel==5.5.0
+numpy==2.6.0
+scipy==1.18.1
+matplotlib
+pytest==9.2.0
+ruff
+nbformat

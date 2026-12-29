@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below, together with the LiTS benchmark paper."
+title: "bmia-liver-seg: uncertainty-aware liver tumor segmentation, audited and corrected"
+type: software
+version: 0.2.0
+authors:
+  - family-names: Biligi
+    given-names: Nischay
+license: MIT
+references:
+  - type: article
+    title: "The Liver Tumor Segmentation Benchmark (LiTS)"
+    authors:
+      - family-names: Bilic
+        given-names: Patrick
+      - name: "and others"
+    journal: "Medical Image Analysis"
+    volume: 84
+    start: "102680"
+    year: 2023
+    doi: 10.1016/j.media.2022.102680
